@@ -1,0 +1,8 @@
+azure-cognitiveservices-speech==1.40.0
+azure-storage-blob==12.22.0
+python-dotenv==1.0.1
+pydub==0.25.1
+webrtcvad==2.0.10
+requests==2.32.3
+sounddevice==0.4.7
+soundfile==0.12.1
